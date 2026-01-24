@@ -1,0 +1,17 @@
+{
+  "id": "neanetwork",
+  "name": "NeaNetwork",
+  "store": "https://nea-network.tebex.io/",
+  "addresses": ["neantw.lat"],
+  "primaryAddress": "neantw.lat",
+  "primaryColor": "#55FFFF",
+  "secondaryColor": "#AAAAAA",
+  "minecraftVersions": ["1.21.*"],
+  "primaryMinecraftVersion": "1.21.1",
+  "primaryRegion": "NA",
+  "regions": ["NA"],
+  "gameTypes": ["PvP", "Survival"],
+  "socials": {
+    "discord": "https://discord.gg/Tv9CwZWc4Q"
+  }
+}
